@@ -1,0 +1,41 @@
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+out/
+[Dd]ebug/
+[Rr]elease/
+artifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# JetBrains / IDE
+.idea/
+*.iml
+.vscode/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Test outputs
+test-output/
+TestResults/
+
+# NuGet
+*.nupkg
+*.snupkg
